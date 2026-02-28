@@ -1,0 +1,14 @@
+[project]
+name = "bandsniperbybit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.2",
+    "pandas>=3.0.1",
+    "pybit>=5.14.0",
+    "pytelegrambotapi>=4.31.0",
+    "python-binance>=1.0.35",
+    "scipy>=1.17.1",
+]
