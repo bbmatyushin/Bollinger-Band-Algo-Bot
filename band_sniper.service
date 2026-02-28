@@ -1,0 +1,15 @@
+[Unit]
+Description=Band Sniper Trading Bot
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/user/band-sniper
+ExecStart=/home/user/band-sniper/.venv/bin/python /home/user/band-sniper/main.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
